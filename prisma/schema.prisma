@@ -1,0 +1,61 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  password  String
+  address   String
+  role      String   @default("NORMAL_USER") // ADMIN, NORMAL_USER, STORE_OWNER
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  store   Store?    @relation("StoreOwner")
+  ratings Rating[]  @relation("UserRatings")
+
+  @@map("users")
+}
+
+model Store {
+  id        String   @id @default(cuid())
+  name      String
+  email     String   @unique
+  address   String
+  ownerId   String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  owner   User     @relation("StoreOwner", fields: [ownerId], references: [id], onDelete: Cascade)
+  ratings Rating[] @relation("StoreRatings")
+
+  @@map("stores")
+}
+
+model Rating {
+  id        String   @id @default(cuid())
+  value     Int      // 1 to 5
+  userId    String
+  storeId   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Relations
+  user  User  @relation("UserRatings", fields: [userId], references: [id], onDelete: Cascade)
+  store Store @relation("StoreRatings", fields: [storeId], references: [id], onDelete: Cascade)
+
+  // Constraints
+  @@unique([userId, storeId]) // One rating per user per store
+  @@map("ratings")
+}
