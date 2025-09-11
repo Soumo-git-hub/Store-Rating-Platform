@@ -1,8 +1,8 @@
 # Store Rating Platform
 
-Enterprise-grade full-stack web application providing comprehensive store rating and management capabilities with advanced role-based access control. Built using modern web technologies and industry best practices.
+Enterprise level full-stack web application providing comprehensive store rating and management capabilities with advanced role-based access control. Built using modern web technologies and industry best practices.
 
-## 🚀 Core Capabilities
+##  Core Capabilities
 
 ### **Multi-Tenant Architecture**
 - **System Administrator**: Complete platform oversight and management
@@ -23,7 +23,7 @@ Enterprise-grade full-stack web application providing comprehensive store rating
 - Granular role-based access control and permission management
 - Comprehensive audit logging and activity monitoring
 
-## 🛠 Technology Stack
+##  Technology Stack
 
 - **Frontend**: Next.js 14, React 18, TypeScript, Tailwind CSS
 - **Backend**: Next.js API Routes with middleware
@@ -32,14 +32,14 @@ Enterprise-grade full-stack web application providing comprehensive store rating
 - **Validation**: Zod schemas for type-safe input validation
 - **UI Components**: Custom components with Lucide React icons
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js 18+ 
 - npm or yarn package manager
 - MySQL 8.0+
 - Git for version control
 
-## ⚡ Quick Start
+##  Quick Start
 
 ### 1. Clone and Install
 ```bash
@@ -78,9 +78,8 @@ npm run dev
 
 Visit `http://localhost:3000` to access the application.
 
-> **Note**: For detailed setup instructions, see [SETUP.md](./SETUP.md)
 
-## 👥 Demo Accounts
+##  Demo Accounts
 
 ### **System Administrator**
 - **Email**: `admin@storerating.com`
@@ -88,16 +87,16 @@ Visit `http://localhost:3000` to access the application.
 - **Access**: Full platform management, user/store creation, analytics
 
 ### **Store Owner**
-- **Email**: `john.smith@electromart.com`  
+- **Email**: `raj.mehra@techworld.com`  
 - **Password**: `StorePass@123`
 - **Access**: Store analytics, customer feedback, rating insights
 
 ### **Normal User**
-- **Email**: `alice.cooper@email.com`
+- **Email**: `aarav.patel@email.com`
 - **Password**: `UserPass@123`
 - **Access**: Store browsing, rating submission, profile management
 
-## 📊 User Roles & Permissions
+##  User Roles & Permissions
 
 ### **System Administrator**
 - Create and manage users (Admin, Store Owner, Normal User)
@@ -127,7 +126,7 @@ Visit `http://localhost:3000` to access the application.
 - **XSS Protection**: React's built-in XSS protection
 - **Role-based Access Control**: Granular permissions per user role
 
-## 📝 Validation Rules
+##  Validation Rules
 
 | Field | Validation Rules |
 |-------|------------------|
@@ -164,7 +163,7 @@ Visit `http://localhost:3000` to access the application.
 - `createdAt` / `updatedAt`: Timestamps
 - **Unique Constraint**: One rating per user per store
 
-## 🚀 Deployment
+##  Deployment
 
 ### **Production Build**
 ```bash
@@ -180,7 +179,7 @@ DATABASE_URL=your-production-database-url
 NODE_ENV=production
 ```
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 store-rating-platform/
@@ -201,7 +200,7 @@ store-rating-platform/
 └── public/              # Static assets
 ```
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Run type checking
@@ -214,7 +213,7 @@ npm run lint
 npm run build
 ```
 
-## 📈 Performance Features
+##  Performance Features
 
 - **Server-Side Rendering**: Next.js SSR for optimal performance
 - **Code Splitting**: Automatic code splitting for faster loads
@@ -241,14 +240,10 @@ npm run db:seed      # Seed database with sample data
 - Consistent naming conventions
 - Comprehensive error handling
 
-## 📞 Support
+##  Support
 
 For questions or issues regarding this project, please refer to the code documentation or contact the development team.
 
-## 📄 License
+##  License
 
 This project is created as an assignment submission and is intended for educational purposes.
-
----
-
-**Built with ❤️ using Next.js, React, TypeScript, and Prisma**

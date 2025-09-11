@@ -25,11 +25,11 @@ async function main() {
   const storeOwnerPassword = await bcrypt.hash('StorePass@123', 12)
   
   const storeOwner1 = await prisma.user.upsert({
-    where: { email: 'john.smith@electromart.com' },
+    where: { email: 'raj.mehra@techworld.com' },
     update: {},
     create: {
-      name: 'John Smith Electronics Store Owner',
-      email: 'john.smith@electromart.com',
+      name: 'Raj Mehra',
+      email: 'raj.mehra@techworld.com',
       password: storeOwnerPassword,
       address: '456 Business Ave, Commerce District, CD 54321, United States',
       role: 'STORE_OWNER'
@@ -37,11 +37,11 @@ async function main() {
   })
 
   const storeOwner2 = await prisma.user.upsert({
-    where: { email: 'owner2@example.com' },
+    where: { email: 'elena.morales@fashionhub.com' },
     update: {},
     create: {
-      name: 'Fashion Boutique Owner Sarah',
-      email: 'owner2@example.com',
+      name: 'Elena Morales',
+      email: 'elena.morales@fashionhub.com',
       password: storeOwnerPassword,
       address: '789 Style Boulevard, Fashion Quarter, FQ 98765, United States',
       role: 'STORE_OWNER'
@@ -52,11 +52,11 @@ async function main() {
   const userPassword = await bcrypt.hash('UserPass@123', 12)
   
   const user1 = await prisma.user.upsert({
-    where: { email: 'alice.cooper@email.com' },
+    where: { email: 'aarav.patel@email.com' },
     update: {},
     create: {
-      name: 'Alice Cooper Regular Customer',
-      email: 'alice.cooper@email.com',
+      name: 'Aarav Patel',
+      email: 'aarav.patel@email.com',
       password: userPassword,
       address: '321 Residential Lane, Suburb Heights, SH 13579, United States',
       role: 'NORMAL_USER'
@@ -64,11 +64,11 @@ async function main() {
   })
 
   const user2 = await prisma.user.upsert({
-    where: { email: 'user2@example.com' },
+    where: { email: 'sofia.khan@email.com' },
     update: {},
     create: {
-      name: 'Shopping Enthusiast Emma',
-      email: 'user2@example.com',
+      name: 'Sofia Khan',
+      email: 'sofia.khan@email.com',
       password: userPassword,
       address: '654 Shopping Circle, Retail Valley, RV 24680, United States',
       role: 'NORMAL_USER'
@@ -150,16 +150,16 @@ async function main() {
   console.log('  Email: admin@storerating.com')
   console.log('  Password: AdminPass@123')
   console.log('\n Store Owner 1:')
-  console.log('  Email: john.smith@electromart.com')
+  console.log('  Email: raj.mehra@techworld.com')
   console.log('  Password: StorePass@123')
   console.log('\n Store Owner 2:')
-  console.log('  Email: owner2@example.com')
+  console.log('  Email: elena.morales@fashionhub.com')
   console.log('  Password: StorePass@123')
   console.log('\n Normal User 1:')
-  console.log('  Email: alice.cooper@email.com')
+  console.log('  Email: aarav.patel@email.com')
   console.log('  Password: UserPass@123')
   console.log('\n Normal User 2:')
-  console.log('  Email: user2@example.com')
+  console.log('  Email: sofia.khan@email.com')
   console.log('  Password: UserPass@123')
 
 }
