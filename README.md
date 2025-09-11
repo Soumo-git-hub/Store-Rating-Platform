@@ -240,10 +240,6 @@ npm run db:seed      # Seed database with sample data
 - Consistent naming conventions
 - Comprehensive error handling
 
-##  Support
-
-For questions or issues regarding this project, please refer to the code documentation or contact the development team.
-
 ##  License
 
 This project is created as an assignment submission and is intended for educational purposes.
