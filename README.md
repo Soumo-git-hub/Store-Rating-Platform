@@ -117,7 +117,7 @@ Visit `http://localhost:3000` to access the application.
 - View personal rating history and activity
 - Update profile information and password
 
-## 🔒 Security Features
+## Security Features
 
 - **Password Security**: bcrypt hashing with salt rounds
 - **JWT Authentication**: Secure token-based session management
@@ -136,7 +136,7 @@ Visit `http://localhost:3000` to access the application.
 | **Address** | Maximum 400 characters, required |
 | **Rating** | Integer between 1-5, required |
 
-## 🗄 Database Schema
+## Database Schema
 
 ### **Users Table**
 - `id`: Unique identifier (CUID)
@@ -200,19 +200,6 @@ store-rating-platform/
 └── public/              # Static assets
 ```
 
-##  Testing
-
-```bash
-# Run type checking
-npm run type-check
-
-# Run linting
-npm run lint
-
-# Run build verification
-npm run build
-```
-
 ##  Performance Features
 
 - **Server-Side Rendering**: Next.js SSR for optimal performance
@@ -221,7 +208,7 @@ npm run build
 - **Database Optimization**: Efficient queries with Prisma ORM
 - **Caching**: Strategic caching for improved performance
 
-## 🔧 Development
+##  Development
 
 ### **Available Scripts**
 ```bash
